@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "gridandfe:block/fe_lamp_off"
+    },
+    "lit=true": {
+      "model": "gridandfe:block/fe_lamp_on"
+    }
+  }
+}

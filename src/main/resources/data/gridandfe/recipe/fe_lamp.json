@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+
+
+  "pattern": [
+    " B ",
+    " L ",
+    " B "
+  ],
+
+  "key": {
+    "B": {
+      "item": "minecraft:stone_button"
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    }
+  },
+
+  "result": {
+    "id": "gridandfe:fe_lamp",
+    "count": 1
+  }
+}
